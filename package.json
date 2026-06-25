@@ -1,0 +1,19 @@
+{
+  "name": "generator-paroley",
+  "version": "1.0.0",
+  "description": "Генератор паролей на JavaScript",
+  "main": "index.js",
+  "bin": {
+    "generator-paroley": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["password", "generator", "cli"],
+  "author": "Tatemka",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tatemka/GENERATOR-PAROLEY"
+  }
+}
