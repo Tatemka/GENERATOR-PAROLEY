@@ -1,8 +1,7 @@
 # Generator Paroley
-
-Генератор паролей на JavaScript
+Генератор паролей на Python
 
 ## Установка
 
 ```bash
-npm install -g generator-paroley
+pip generator-paroley
